@@ -1,0 +1,16 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# TensorBoard logs
+logs/
+
+# Large datasets (exceed GitHub 100 MB file limit / downloadable)
+Data Augmentation/datasets/
+Word2Vec Gensim/reviews_Cell_Phones_and_Accessories_5.json
+Word2Vec Gensim/Exercise/reviews_Sports_and_Outdoors_5.json
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
